@@ -585,6 +585,11 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
         throw new Error('HTTP ' + response.status);
       }
 
+      const result = await response.json();
+      if (result.success === 'false' || result.success === false) {
+        throw new Error(result.message || 'Form submission failed');
+      }
+
       form.reset();
       form.style.display = 'none';
       if (success) success.style.display = 'block';
