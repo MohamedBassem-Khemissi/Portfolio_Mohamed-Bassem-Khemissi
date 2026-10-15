@@ -38,6 +38,14 @@ const TRANSLATIONS = {
     'hero.btn.projects': 'View Projects',
     'hero.trust.label':  'Specializations ·',
 
+    /* Intro Video */
+    'hero.video.title':   'DigiBuild · Video Introduction',
+    'hero.video.turnOn':  'Turn On',
+    'hero.video.turnOff': 'Turn Off',
+    'hero.video.ready':   'Ready',
+    'hero.video.playing': 'Playing',
+    'hero.video.paused':  'Paused',
+
     /* BIM Card */
     'bim.title':        'DigiBuild · BIM Coordination Hub',
     'bim.live':         'Live',
@@ -297,6 +305,14 @@ const TRANSLATIONS = {
     'hero.btn.projects': 'Voir les Projets',
     'hero.trust.label':  'Spécialisations ·',
 
+    /* Vidéo d'introduction */
+    'hero.video.title':   'DigiBuild · Vidéo d\'Introduction',
+    'hero.video.turnOn':  'Allumer',
+    'hero.video.turnOff': 'Éteindre',
+    'hero.video.ready':   'Prêt',
+    'hero.video.playing': 'En lecture',
+    'hero.video.paused':  'En pause',
+
     'bim.title':        'DigiBuild · Hub de Coordination BIM',
     'bim.live':         'En Direct',
     'bim.proj.name':    'Supertall Lusail — T4 2026',
@@ -545,6 +561,14 @@ const TRANSLATIONS = {
     'hero.btn.watch':    'Intro ansehen',
     'hero.btn.projects': 'Projekte ansehen',
     'hero.trust.label':  'Spezialisierungen ·',
+
+    /* Video-Einführung */
+    'hero.video.title':   'DigiBuild · Video-Einführung',
+    'hero.video.turnOn':  'Einschalten',
+    'hero.video.turnOff': 'Ausschalten',
+    'hero.video.ready':   'Bereit',
+    'hero.video.playing': 'Wiedergabe',
+    'hero.video.paused':  'Pausiert',
 
     'bim.title':        'DigiBuild · BIM-Koordinations-Hub',
     'bim.live':         'Live',

@@ -189,75 +189,102 @@
     </div>
   </div>
 
-  <!-- Right: BIM Dashboard Card -->
-  <div class="hero-right" aria-hidden="true">
-    <div class="bim-card">
+  <!-- Right: Intro Video Player Showcase -->
+  <div class="hero-right">
+    <div class="hero-video-card" id="heroVideoCard">
       <!-- Card Header -->
-      <div class="bim-card-header">
+      <div class="hero-video-header">
         <div class="bim-card-dots">
           <div class="bim-card-dot"></div>
           <div class="bim-card-dot"></div>
           <div class="bim-card-dot"></div>
         </div>
-        <span class="bim-card-title" data-i18n="bim.title">DigiBuild · BIM Coordination Hub</span>
-        <span class="bim-card-status" data-i18n="bim.live">Live</span>
+        <span class="hero-video-title" data-i18n="hero.video.title">DigiBuild · Video Introduction</span>
+        <div class="hero-video-status" id="heroVideoStatus">
+          <span class="video-status-dot"></span>
+          <span class="video-status-text" id="heroVideoStatusText" data-i18n="hero.video.ready">Ready</span>
+        </div>
       </div>
 
-      <div class="bim-card-body">
-        <!-- Active Project -->
-        <div class="bim-project-row">
-          <div class="bim-project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          </div>
-          <div>
-            <div class="bim-project-name" data-i18n="bim.proj.name">Lusail Supertall — Q4 2026</div>
-            <div class="bim-project-sub" data-i18n="bim.proj.sub">68F · Mixed-Use · BIM 360 · ISO 19650</div>
-          </div>
-          <span class="badge badge-green bim-project-badge" data-i18n="bim.active">Active</span>
-        </div>
+      <!-- Video Screen Viewport -->
+      <div class="hero-video-screen" id="heroVideoScreen">
+        <video
+          id="heroIntroVideo"
+          class="hero-video-element"
+          playsinline
+          preload="metadata"
+          poster="assets/images/video_poster.jpg"
+          aria-label="DigiBuild Solutions and Mohamed Bassem Khemissi Video Introduction">
+          <source src="assets/video/intro.mp4" type="video/mp4" />
+          <source src="assets/video/Generate_other_video_but_I_wan.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
 
-        <!-- Key Metrics -->
-        <div class="bim-metrics">
-          <div class="bim-metric">
-            <div class="bim-metric-val blue" id="heroClashes">0</div>
-            <div class="bim-metric-lbl" data-i18n="bim.m.clashes">Open Clashes</div>
-          </div>
-          <div class="bim-metric">
-            <div class="bim-metric-val green">LOD 400</div>
-            <div class="bim-metric-lbl" data-i18n="bim.m.lod">Model Level</div>
-          </div>
-          <div class="bim-metric">
-            <div class="bim-metric-val violet">ISO ✓</div>
-            <div class="bim-metric-lbl" data-i18n="bim.m.iso">Compliance</div>
-          </div>
-        </div>
+        <!-- Big Center Play / Turn On Button Overlay -->
+        <button id="heroVideoCenterPlay" class="hero-video-center-btn" aria-label="Turn on video">
+          <svg class="center-icon-play" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          <svg class="center-icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+            <rect x="6" y="4" width="4" height="16"/>
+            <rect x="14" y="4" width="4" height="16"/>
+          </svg>
+        </button>
 
-        <!-- Progress bars -->
-        <div class="bim-progress-group">
-          <div class="bim-progress-item">
-            <div class="bim-progress-label"><span data-i18n="bim.bar.arch">Architecture</span> <span>94%</span></div>
-            <div class="bim-bar-track"><div class="bim-bar-fill blue" style="width:94%;--delay:.3s"></div></div>
-          </div>
-          <div class="bim-progress-item">
-            <div class="bim-progress-label"><span data-i18n="bim.bar.struct">Structure</span> <span>88%</span></div>
-            <div class="bim-bar-track"><div class="bim-bar-fill violet" style="width:88%;--delay:.5s"></div></div>
-          </div>
-          <div class="bim-progress-item">
-            <div class="bim-progress-label"><span data-i18n="bim.bar.mep">MEP Coordination</span> <span>76%</span></div>
-            <div class="bim-bar-track"><div class="bim-bar-fill green" style="width:76%;--delay:.7s"></div></div>
+        <!-- Watermark / Tag -->
+        <div class="hero-video-watermark">
+          <img src="assets/images/digibuild_icon.png" alt="DigiBuild" width="20" height="20" />
+          <span>DigiBuild Solutions</span>
+        </div>
+      </div>
+
+      <!-- Controls Deck with Turn On / Turn Off Button -->
+      <div class="hero-video-controls">
+        <!-- Timeline -->
+        <div class="hero-video-timeline-wrap">
+          <div class="hero-video-timeline" id="heroVideoTimeline" role="slider" aria-label="Seek video playback" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+            <div class="hero-video-progress" id="heroVideoProgress"></div>
           </div>
         </div>
 
-        <!-- Clash status -->
-        <div class="bim-clash-row">
-          <div class="bim-clash-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <div class="hero-video-controls-bottom">
+          <!-- Primary Turn On / Turn Off Button -->
+          <button id="heroVideoToggleBtn" class="btn-video-power is-off" aria-label="Turn video on or off" title="Turn On / Turn Off">
+            <span class="power-icon-ring">
+              <svg class="power-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18.36 6.64a9 9 0 1 1-12.73 0"/>
+                <line x1="12" y1="2" x2="12" y2="12"/>
+              </svg>
+            </span>
+            <span class="power-label" id="heroVideoPowerLabel" data-i18n="hero.video.turnOn">Turn On</span>
+          </button>
+
+          <!-- Time Display -->
+          <span class="hero-video-time" id="heroVideoTime">0:00 / 0:10</span>
+
+          <!-- Audio & Fullscreen Tools -->
+          <div class="hero-video-tools">
+            <button id="heroVideoMuteBtn" class="btn-video-tool" aria-label="Toggle sound" title="Sound On / Off">
+              <svg class="tool-icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              </svg>
+              <svg class="tool-icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <line x1="23" y1="9" x2="17" y2="15"/>
+                <line x1="17" y1="9" x2="23" y2="15"/>
+              </svg>
+            </button>
+
+            <button id="heroVideoFullscreenBtn" class="btn-video-tool" aria-label="Fullscreen" title="Fullscreen">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </button>
           </div>
-          <div class="bim-clash-text">
-            <strong data-i18n="bim.clash.strong">0 Critical Clashes</strong>
-            <span data-i18n="bim.clash.sub">Last coordination: Today, 02:41 AM</span>
-          </div>
-          <span class="bim-clash-badge" data-i18n="bim.clash.badge">Resolved</span>
         </div>
       </div>
     </div>
