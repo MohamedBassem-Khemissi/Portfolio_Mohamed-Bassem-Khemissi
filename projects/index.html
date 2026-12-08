@@ -6,25 +6,21 @@
   <meta name="theme-color" content="#FFFFFF" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
-  <title>Selected BIM Experience &amp; Project Scopes | DigiBuild Solutions</title>
-  <meta name="description" content="Representative multidisciplinary BIM project experience across residential, commercial, healthcare, infrastructure, and MEP scopes. Anonymized details available on request." />
+  <title>Work Samples &amp; BIM Deliverable Examples | DigiBuild Solutions</title>
+  <meta name="description" content="Structured illustrative BIM and CAD deliverable examples from DigiBuild Solutions: Scan-to-BIM (Point Cloud to Revit), Point Cloud/PDF to AutoCAD 2D, Revit discipline modeling, and parametric Revit families." />
   <meta name="author" content="Mohamed Bassem Khemissi" />
   <link rel="canonical" href="https://digibuild-solutions.com/projects/" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DigiBuild Solutions" />
-  <meta property="og:title" content="Selected BIM Experience &amp; Project Scopes | DigiBuild Solutions" />
-  <meta property="og:description" content="Representative BIM modeling, MEP coordination, and Revit automation project scopes delivered within multidisciplinary AEC teams." />
+  <meta property="og:title" content="Work Samples &amp; BIM Deliverable Examples | DigiBuild Solutions" />
+  <meta property="og:description" content="Clearly labeled BIM &amp; CAD workflow examples across Scan-to-BIM, AutoCAD 2D drafting, Revit modeling, and family creation." />
   <meta property="og:url" content="https://digibuild-solutions.com/projects/" />
   <meta property="og:image" content="https://digibuild-solutions.com/assets/images/digibuild_social.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Selected BIM Experience &amp; Project Scopes | DigiBuild Solutions" />
-  <meta name="twitter:description" content="Representative BIM modeling, MEP coordination, and Revit automation project scopes delivered within multidisciplinary AEC teams." />
+  <meta name="twitter:title" content="Work Samples &amp; BIM Deliverable Examples | DigiBuild Solutions" />
+  <meta name="twitter:description" content="Clearly labeled Scan-to-BIM, AutoCAD 2D, Revit modeling, and family creation workflow examples." />
   <meta name="twitter:image" content="https://digibuild-solutions.com/assets/images/digibuild_social.png" />
 
   <link rel="icon" type="image/png" href="../assets/images/digibuild_mark.png" />
@@ -33,154 +29,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="../styles.css" />
 
-  <style>
-    .projects-page-hero {
-      padding: clamp(112px, 14vw, 152px) var(--container-pad) clamp(36px, 5vw, 56px);
-      background: radial-gradient(circle at 80% 20%, rgba(37,99,235,0.06) 0%, transparent 50%);
-    }
-    .service-nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-      height: 72px;
-      display: flex;
-      align-items: center;
-    }
-    .full-proj-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--r-2xl);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform var(--dur-med) var(--ease), box-shadow var(--dur-med) var(--ease), border-color var(--dur-med) var(--ease);
-    }
-    .full-proj-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-lg);
-      border-color: var(--border-accent);
-    }
-    .full-proj-img {
-      height: 220px;
-      position: relative;
-      overflow: hidden;
-      background: #0F172A;
-    }
-    .full-proj-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform var(--dur-slow) var(--ease);
-    }
-    .full-proj-card:hover .full-proj-img img {
-      transform: scale(1.04);
-    }
-    .full-proj-body {
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-    }
-    .disclosure-box {
-      padding: 12px 14px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--r-md);
-      margin: 12px 0;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: .82rem;
-      color: var(--text-secondary);
-      line-height: 1.5;
-    }
-    .disclosure-box strong { color: var(--text-primary); }
-    .deliv-list {
-      margin: 8px 0 14px;
-      padding-left: 18px;
-      list-style: disc;
-      color: var(--text-secondary);
-      font-size: .84rem;
-      line-height: 1.55;
-    }
-    .deliv-list li { margin-bottom: 4px; }
-    .nda-note {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: var(--r-sm);
-      background: var(--bg-surface);
-      border: 1px dashed var(--border-strong);
-      font-size: .76rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-    .cta-card {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
-      color: #FFFFFF;
-      border-radius: var(--r-2xl);
-      padding: clamp(32px, 6vw, 52px);
-      margin: 64px 0 0;
-      text-align: center;
-      box-shadow: var(--shadow-lg);
-    }
-  </style>
-
-  <!-- Schema.org CollectionPage / ItemList JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "@id": "https://digibuild-solutions.com/projects/#webpage",
     "url": "https://digibuild-solutions.com/projects/",
-    "name": "Selected BIM Experience & Project Scopes | DigiBuild Solutions",
-    "description": "Representative multidisciplinary BIM project scopes across residential, commercial, healthcare, transport, and industrial MEP workflows.",
+    "name": "Work Samples & BIM Deliverable Examples | DigiBuild Solutions",
+    "description": "Structured illustrative BIM and CAD deliverable workflows covering Scan-to-BIM, AutoCAD 2D, Revit modeling, and parametric Revit families.",
     "publisher": {
-      "@type": "Organization",
+      "@type": "ProfessionalService",
       "name": "DigiBuild Solutions",
       "url": "https://digibuild-solutions.com/"
     },
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "High-Rise Mixed-Use Development — Representative BIM Experience",
-          "description": "Architectural Revit modeling and federated model coordination contributed within a multidisciplinary AEC team."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Healthcare Facility Expansion — Representative BIM Experience",
-          "description": "Structural and MEP BIM modeling support, clash review logs, and COBie parameter structuring."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Public Transport & Terminal Building — Representative BIM Experience",
-          "description": "Architectural Revit production, parametric façade family support, and openBIM IFC exchange checks."
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Multi-Building Urban District — Representative BIM Experience",
-          "description": "Multi-model BIM coordination and pyRevit / Dynamo scripting for naming and QA workflows."
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "name": "Industrial Utility & Plant Facility — Representative BIM Experience",
-          "description": "Dense MEP piping and equipment coordination with Navisworks clash grouping and ACC issue tracking."
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "name": "Multi-Tower Residential Development — Representative BIM Experience",
-          "description": "Architectural and structural Revit modeling, standardized unit family libraries, and quantity schedules."
-        }
+        { "@type": "ListItem", "position": 1, "name": "Point Cloud to Revit Existing-Conditions Model (Illustrative Workflow)" },
+        { "@type": "ListItem", "position": 2, "name": "Point Cloud / PDF to AutoCAD 2D Plans & Elevations (Illustrative Workflow)" },
+        { "@type": "ListItem", "position": 3, "name": "Revit Discipline Modeling & Documentation (Illustrative Workflow)" },
+        { "@type": "ListItem", "position": 4, "name": "Parametric Revit Family Creation (.RFA) (Illustrative Workflow)" }
       ]
     }
   }
@@ -188,442 +56,202 @@
 </head>
 <body>
 
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Navigation -->
-  <nav class="service-nav" aria-label="Projects navigation">
-    <div class="container" style="display:flex;align-items:center;justify-content:space-between;width:100%;gap:12px;">
-      <a href="../" class="nav-logo" style="display:flex;align-items:center;gap:10px;" aria-label="DigiBuild Solutions Home">
-        <img src="../assets/images/digibuild_logo.png" alt="DigiBuild Solutions" width="160" height="36" style="height:34px;width:auto;" />
-      </a>
-      <div class="service-nav-links" style="display:flex;align-items:center;gap:20px;">
-        <a href="../#production-support" class="service-nav-hide-sm" style="font-size:.88rem;color:var(--text-secondary);font-weight:500;">Services</a>
-        <a href="../#about" class="service-nav-hide-sm" style="font-size:.88rem;color:var(--text-secondary);font-weight:500;">About</a>
-        <a href="./" style="font-size:.88rem;color:var(--blue);font-weight:600;" aria-current="page">Projects</a>
-        <a href="../#contact" class="btn btn-primary btn-sm" style="border-radius:var(--r-full);">Discuss Your Scope</a>
+<nav class="lp-nav" aria-label="Work samples navigation">
+  <div class="container lp-nav-inner">
+    <a href="../" class="nav-logo" aria-label="DigiBuild Solutions Home">
+      <img src="../assets/images/digibuild_logo.png" alt="DigiBuild Solutions" width="160" height="34" style="height:34px;width:auto;" />
+    </a>
+    <div class="lp-nav-links">
+      <a href="../" class="lp-nav-hide-sm">Home</a>
+      <a href="../scan-to-bim/" class="lp-nav-hide-sm">Scan-to-BIM</a>
+      <a href="../point-cloud-to-autocad/" class="lp-nav-hide-sm">AutoCAD 2D</a>
+      <a href="../revit-bim-production/" class="lp-nav-hide-sm">BIM Production</a>
+      <a href="./" aria-current="page">Work Samples</a>
+      <div class="lang-links" aria-label="Language selection">
+        <a href="./" class="active" aria-current="page" lang="en">EN</a>
+        <a href="../fr/#samples" hreflang="fr" lang="fr">FR</a>
       </div>
+      <a href="../#contact" class="btn btn-primary btn-sm">Request Estimate</a>
     </div>
-  </nav>
+  </div>
+</nav>
 
-  <!-- Hero Section -->
-  <header class="projects-page-hero">
-    <div class="container">
-      <div class="section-tag" style="margin-bottom:18px;">
-        <span class="dot"></span>
-        <span>Selected BIM Experience</span>
-      </div>
-      <h1 style="font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.15;font-weight:800;letter-spacing:-0.02em;color:var(--text-primary);max-width:920px;margin-bottom:20px;">
-        Representative BIM <span class="gradient-text">Project Experience</span>
-      </h1>
-      <p style="font-size:clamp(1rem,1.8vw,1.18rem);color:var(--text-secondary);max-width:780px;line-height:1.65;margin-bottom:28px;">
-        Experience across residential, commercial, healthcare, transport, and MEP projects — contributed within multidisciplinary AEC delivery teams. All visuals below are conceptual representations; anonymized project extracts and sample deliverables are available on request, subject to confidentiality.
-      </p>
-
-      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
-        <a href="../#contact" class="btn btn-primary btn-lg">
-          <span>Request a Project Review</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-        <a href="../assets/portfolio.pdf" download class="btn btn-secondary btn-lg">
-          <span>Download Portfolio PDF</span>
-        </a>
-      </div>
-
-      <!-- Quick Filter Buttons -->
-      <div class="filter-row" style="margin-top:24px;justify-content:flex-start;" role="group" aria-label="Filter projects by discipline">
-        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Disciplines</button>
-        <button type="button" class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture</button>
-        <button type="button" class="filter-btn" data-filter="structure" aria-pressed="false">Structure</button>
-        <button type="button" class="filter-btn" data-filter="mep" aria-pressed="false">MEP</button>
-        <button type="button" class="filter-btn" data-filter="coordination" aria-pressed="false">Coordination</button>
-      </div>
+<header class="lp-hero">
+  <div class="container">
+    <div class="section-tag"><span class="dot"></span><span>Work Samples &amp; Confidentiality Policy</span></div>
+    <h1 style="max-width:860px;margin-bottom:18px;">
+      Structured BIM &amp; CAD <span class="gradient-text">Deliverable Examples</span>
+    </h1>
+    <p style="font-size:clamp(1rem,1.7vw,1.16rem);color:var(--text-secondary);max-width:780px;line-height:1.7;margin-bottom:24px;">
+      DigiBuild does not publish confidential client drawings, client names, or unverified metrics online. Each card below documents a transparent <strong>illustrative workflow</strong> — including input requirements, modeling scope, exclusions, deliverables, software, and QA checks. Anonymized demonstration files or screenshots can be shared directly during an inquiry.
+    </p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;">
+      <a href="../#contact" class="btn btn-primary btn-lg">Request a Project Estimate</a>
+      <a href="../scan-to-bim/" class="btn btn-secondary btn-lg">Explore Scan-to-BIM</a>
     </div>
-  </header>
+  </div>
+</header>
 
-  <!-- Projects Grid Main Content -->
-  <main id="main-content" class="container" style="padding-bottom:80px;">
+<main id="main-content" class="container" style="padding:56px var(--container-pad) 84px;">
 
-    <div class="projects-grid" id="projectsContainer" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px;">
+  <div class="samples-grid">
 
-      <!-- Project 1 -->
-      <article class="full-proj-card" data-category="architecture coordination">
-        <div class="full-proj-img">
-          <img src="../assets/images/project_tower.jpg" alt="Conceptual visual representing a high-rise mixed-use BIM development" width="1200" height="670" loading="lazy" decoding="async" />
-          <span class="proj-tag pt-arch">Architecture · Coordination</span>
-          <span class="proj-visual-label">Representative Visual</span>
+    <!-- Sample A -->
+    <article class="sample-card">
+      <div class="sample-schematic" aria-hidden="true">
+        <span class="sample-type-badge">Sample A · Point Cloud to Revit</span>
+        <svg class="schematic-art" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="26" width="150" height="98" rx="8" stroke="#60A5FA" stroke-dasharray="3 4" stroke-width="1.4" fill="rgba(37,99,235,0.08)"/>
+          <g fill="#93C5FD" opacity="0.8">
+            <circle cx="42" cy="46" r="1.8"/><circle cx="74" cy="44" r="1.8"/><circle cx="112" cy="48" r="1.8"/><circle cx="150" cy="44" r="1.8"/>
+            <circle cx="48" cy="72" r="1.6"/><circle cx="88" cy="70" r="1.5"/><circle cx="128" cy="74" r="1.6"/><circle cx="146" cy="82" r="1.5"/>
+            <circle cx="40" cy="102" r="1.8"/><circle cx="90" cy="98" r="1.8"/><circle cx="144" cy="100" r="1.8"/>
+          </g>
+          <text x="93" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">POINT CLOUD INPUT</text>
+          <path d="M180 75H228M228 75L220 68M228 75L220 82" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <g stroke="#A78BFA" stroke-width="1.6" fill="rgba(124,58,237,0.14)">
+            <polygon points="244,44 318,24 392,44 318,64"/>
+            <polygon points="244,44 318,64 318,120 244,100"/>
+            <polygon points="392,44 318,64 318,120 392,100"/>
+          </g>
+          <text x="318" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">NATIVE REVIT (.RVT)</text>
+        </svg>
+        <span class="sample-status-pill">Illustrative Workflow</span>
+      </div>
+      <div class="sample-body">
+        <h2>Point Cloud to Revit Existing-Conditions Model</h2>
+        <p class="sample-lead">End-to-end remote modeling workflow turning registered laser scans into clean, native Autodesk Revit existing-condition models.</p>
+        <div class="sample-meta-list">
+          <div class="sample-meta-item"><strong>Classification</strong>Illustrative workflow (not a client-commissioned showcase)</div>
+          <div class="sample-meta-item"><strong>Inputs &amp; Software</strong>Registered point cloud + client template · Revit &amp; ReCap</div>
+          <div class="sample-meta-item"><strong>Scope &amp; Exclusions</strong>Visible architectural/structural elements; concealed assemblies excluded unless documented</div>
+          <div class="sample-meta-item"><strong>QA &amp; Outputs</strong>Clean .RVT model, scan-slice visual alignment check, naming &amp; warning audit, optional IFC</div>
         </div>
-        <div class="full-proj-body">
-          <h2 style="font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.3;">
-            High-Rise Mixed-Use Development
-          </h2>
-          <p style="font-size:.86rem;color:var(--text-secondary);line-height:1.55;">
-            Architectural Revit modeling and federated model coordination across residential, hospitality, and podium zones under ISO 19650-aligned workflows.
-          </p>
-
-          <div class="disclosure-box">
-            <div><strong>My Role &amp; Contribution:</strong> Contributed within a multidisciplinary BIM team to architectural Revit model production, BEP-aligned folder/naming setup, and clash tracking.</div>
-            <div><strong>Discipline:</strong> Architecture &amp; Multidisciplinary Coordination</div>
-            <div><strong>Scope of Work:</strong> Native Revit modeling, federated coordination reviews, and documentation sheet alignment.</div>
-          </div>
-
-          <div style="font-size:.82rem;font-weight:700;color:var(--text-primary);">Deliverables:</div>
-          <ul class="deliv-list">
-            <li>Architectural Revit (.RVT) model packages</li>
-            <li>Federated coordination models for multidisciplinary review</li>
-            <li>Navisworks clash reports and BCF issue logs</li>
-            <li>openBIM IFC exchange exports</li>
-          </ul>
-
-          <div class="proj-chips" style="margin-top:auto;padding-top:8px;">
-            <span class="proj-chip">Revit</span>
-            <span class="proj-chip">Navisworks Manage</span>
-            <span class="proj-chip">BIM 360 / ACC</span>
-            <span class="proj-chip">Dynamo</span>
-            <span class="proj-chip">IFC</span>
-          </div>
-
-          <div class="nda-note">
-            <strong>Confidentiality Note:</strong> Representative BIM experience. Client name, location, and exact figures are withheld under NDA; anonymized details available on request.
-          </div>
-
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
-            <a href="../services/mep-bim-coordination/" style="font-size:.84rem;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:4px;">
-              Related Service: BIM Coordination &rarr;
-            </a>
-          </div>
+        <div class="sample-foot">
+          <a href="../scan-to-bim/" class="prod-cta-link">View Scan-to-BIM Service &rarr;</a>
+          <a href="../#contact" class="prod-detail-link">Request sample extract</a>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <!-- Project 2 -->
-      <article class="full-proj-card" data-category="structure mep coordination">
-        <div class="full-proj-img">
-          <img src="../assets/images/project_hospital.jpg" alt="Conceptual visual representing a healthcare facility BIM scope" width="1200" height="670" loading="lazy" decoding="async" />
-          <span class="proj-tag pt-str">Structure · MEP</span>
-          <span class="proj-visual-label">Representative Visual</span>
+    <!-- Sample B -->
+    <article class="sample-card">
+      <div class="sample-schematic" aria-hidden="true">
+        <span class="sample-type-badge">Sample B · Point Cloud / PDF to AutoCAD</span>
+        <svg class="schematic-art" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="24" width="166" height="98" rx="4" stroke="#60A5FA" stroke-width="1.6" fill="rgba(37,99,235,0.08)"/>
+          <line x1="24" y1="68" x2="190" y2="68" stroke="#93C5FD" stroke-width="1.2"/>
+          <line x1="108" y1="24" x2="108" y2="122" stroke="#93C5FD" stroke-width="1.2"/>
+          <text x="107" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">FLOOR PLAN (.DWG)</text>
+          <rect x="228" y="34" width="166" height="88" rx="4" stroke="#A78BFA" stroke-width="1.6" fill="rgba(124,58,237,0.08)"/>
+          <line x1="228" y1="78" x2="394" y2="78" stroke="#C4B5FD" stroke-width="1.2"/>
+          <text x="311" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">SECTION &amp; ELEVATION</text>
+        </svg>
+        <span class="sample-status-pill">Illustrative Workflow</span>
+      </div>
+      <div class="sample-body">
+        <h2>Point Cloud / PDF to AutoCAD 2D Drawings</h2>
+        <p class="sample-lead">Measured 2D floor plans, cross-sections, and façade elevations drafted cleanly in AutoCAD using your layer charter, units, and title block.</p>
+        <div class="sample-meta-list">
+          <div class="sample-meta-item"><strong>Classification</strong>Illustrative workflow (not a client-commissioned showcase)</div>
+          <div class="sample-meta-item"><strong>Inputs &amp; Software</strong>Point-cloud slices or PDF/scans · AutoCAD</div>
+          <div class="sample-meta-item"><strong>Units &amp; Limits</strong>Matched to client scale/units; precision bounded by input scan density or PDF clarity</div>
+          <div class="sample-meta-item"><strong>QA &amp; Outputs</strong>Layered .DWG, plotted .PDF sheets, purge/audit check, discrepancy note</div>
         </div>
-        <div class="full-proj-body">
-          <h2 style="font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.3;">
-            Healthcare Facility Expansion
-          </h2>
-          <p style="font-size:.86rem;color:var(--text-secondary);line-height:1.55;">
-            Structural and MEP BIM authoring and coordination support for technical clinical zones requiring structured asset parameter governance.
-          </p>
-
-          <div class="disclosure-box">
-            <div><strong>My Role &amp; Contribution:</strong> Contributed within the project BIM team to structural and MEP Revit modeling, Solibri model checks, and COBie parameter structuring.</div>
-            <div><strong>Discipline:</strong> Structure &amp; MEP Coordination</div>
-            <div><strong>Scope of Work:</strong> Technical clinical zone modeling, clash matrices, and asset data preparation.</div>
-          </div>
-
-          <div style="font-size:.82rem;font-weight:700;color:var(--text-primary);">Deliverables:</div>
-          <ul class="deliv-list">
-            <li>Coordinated Structural and MEP Revit models</li>
-            <li>Navisworks clash test matrices and review logs</li>
-            <li>Solibri model checking and QA audit notes</li>
-            <li>COBie-structured equipment parameter schedules</li>
-          </ul>
-
-          <div class="proj-chips" style="margin-top:auto;padding-top:8px;">
-            <span class="proj-chip">Revit Structure</span>
-            <span class="proj-chip">Revit MEP</span>
-            <span class="proj-chip">Solibri</span>
-            <span class="proj-chip">COBie</span>
-            <span class="proj-chip">Python</span>
-          </div>
-
-          <div class="nda-note">
-            <strong>Confidentiality Note:</strong> Representative BIM experience. Project details and client information remain confidential and available on request where permitted.
-          </div>
-
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
-            <a href="../services/bim-management-iso-19650/" style="font-size:.84rem;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:4px;">
-              Related Service: ISO 19650 Workflows &rarr;
-            </a>
-          </div>
+        <div class="sample-foot">
+          <a href="../point-cloud-to-autocad/" class="prod-cta-link">View AutoCAD 2D Service &rarr;</a>
+          <a href="../#contact" class="prod-detail-link">Request sample extract</a>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <!-- Project 3 -->
-      <article class="full-proj-card" data-category="architecture">
-        <div class="full-proj-img">
-          <img src="../assets/images/project_airport.jpg" alt="Conceptual visual representing a large-span transport terminal BIM workflow" width="1200" height="670" loading="lazy" decoding="async" />
-          <span class="proj-tag pt-arch">Architecture · openBIM</span>
-          <span class="proj-visual-label">Representative Visual</span>
+    <!-- Sample C -->
+    <article class="sample-card">
+      <div class="sample-schematic" aria-hidden="true">
+        <span class="sample-type-badge">Sample C · Revit Production</span>
+        <svg class="schematic-art" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="26" y="22" width="220" height="100" rx="6" stroke="#34D399" stroke-width="1.5" fill="rgba(16,185,129,0.08)"/>
+          <rect x="38" y="34" width="124" height="76" stroke="#6EE7B7" stroke-width="1.2"/>
+          <rect x="266" y="22" width="128" height="100" rx="6" stroke="#60A5FA" stroke-width="1.5" fill="rgba(37,99,235,0.08)"/>
+          <text x="136" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">SHEET SET &amp; VIEWS</text>
+          <text x="330" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">SCHEDULES &amp; QA</text>
+        </svg>
+        <span class="sample-status-pill">Illustrative Workflow</span>
+      </div>
+      <div class="sample-body">
+        <h2>Revit Discipline Modeling &amp; Documentation</h2>
+        <p class="sample-lead">Remote Revit modeling, sheet setup, schedules, and defined coordination/QA support contributed within client architecture, structural, or MEP teams.</p>
+        <div class="sample-meta-list">
+          <div class="sample-meta-item"><strong>Classification</strong>Illustrative workflow (previous team experience discussed confidentially)</div>
+          <div class="sample-meta-item"><strong>Inputs &amp; Software</strong>CAD markups, reference models, client template · Revit &amp; Navisworks</div>
+          <div class="sample-meta-item"><strong>Scope &amp; Role</strong>Production modeling, redline updates, sheet production, and defined clash logs</div>
+          <div class="sample-meta-item"><strong>QA &amp; Outputs</strong>Native .RVT, .PDF/.DWG sheets, schedules, IFC export, template QA check</div>
         </div>
-        <div class="full-proj-body">
-          <h2 style="font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.3;">
-            Public Transport &amp; Terminal Building
-          </h2>
-          <p style="font-size:.86rem;color:var(--text-secondary);line-height:1.55;">
-            Architectural BIM production, parametric façade component support, and openBIM IFC exchange validation across international collaborating teams.
-          </p>
-
-          <div class="disclosure-box">
-            <div><strong>My Role &amp; Contribution:</strong> Contributed within an international design team to architectural Revit models, Dynamo façade components, room schedules, and IFC checks.</div>
-            <div><strong>Discipline:</strong> Architecture &amp; openBIM Exchange</div>
-            <div><strong>Scope of Work:</strong> Architectural modeling, parametric façade family support, and IFC validation.</div>
-          </div>
-
-          <div style="font-size:.82rem;font-weight:700;color:var(--text-primary);">Deliverables:</div>
-          <ul class="deliv-list">
-            <li>Architectural Revit (.RVT) models and sheet sets</li>
-            <li>Parametric façade Revit family components</li>
-            <li>IFC 4 model exports validated for external exchange</li>
-            <li>Room data schedules and area take-offs</li>
-          </ul>
-
-          <div class="proj-chips" style="margin-top:auto;padding-top:8px;">
-            <span class="proj-chip">Revit Architecture</span>
-            <span class="proj-chip">Dynamo</span>
-            <span class="proj-chip">Solibri</span>
-            <span class="proj-chip">IFC 4</span>
-            <span class="proj-chip">AutoCAD</span>
-          </div>
-
-          <div class="nda-note">
-            <strong>Confidentiality Note:</strong> Representative BIM experience. Specific project identity and metrics are anonymized subject to confidentiality.
-          </div>
-
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
-            <a href="../services/freelance-bim-modeling/" style="font-size:.84rem;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:4px;">
-              Related Service: Freelance BIM Modeling &rarr;
-            </a>
-          </div>
+        <div class="sample-foot">
+          <a href="../revit-bim-production/" class="prod-cta-link">View BIM Production Service &rarr;</a>
+          <a href="../#contact" class="prod-detail-link">Request sample extract</a>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <!-- Project 4 -->
-      <article class="full-proj-card" data-category="architecture structure mep coordination">
-        <div class="full-proj-img">
-          <img src="../assets/images/project_ecodistrict.jpg" alt="Conceptual visual representing a multi-building urban district BIM workflow" width="1200" height="670" loading="lazy" decoding="async" />
-          <span class="proj-tag pt-coord">Multi-Discipline · Automation</span>
-          <span class="proj-visual-label">Representative Visual</span>
+    <!-- Sample D -->
+    <article class="sample-card">
+      <div class="sample-schematic" aria-hidden="true">
+        <span class="sample-type-badge">Sample D · Revit Families</span>
+        <svg class="schematic-art" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="28" y="28" width="136" height="92" rx="6" stroke="#FBBF24" stroke-width="1.5" fill="rgba(217,119,6,0.1)"/>
+          <rect x="58" y="48" width="76" height="52" stroke="#60A5FA" stroke-width="1.6"/>
+          <rect x="196" y="24" width="198" height="98" rx="6" stroke="#93C5FD" stroke-width="1.4" fill="rgba(37,99,235,0.08)"/>
+          <text x="210" y="48" fill="#93C5FD" font-family="monospace" font-size="10">PARAMETRIC .RFA</text>
+          <text x="210" y="72" fill="#E2E8F0" font-family="monospace" font-size="9.5">Dimensions &amp; Types [Flexed]</text>
+          <text x="210" y="92" fill="#E2E8F0" font-family="monospace" font-size="9.5">Shared Parameters  [Mapped]</text>
+          <text x="96" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">FAMILY GEOMETRY</text>
+          <text x="295" y="138" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="10">SCHEDULES &amp; TYPES</text>
+        </svg>
+        <span class="sample-status-pill">Illustrative Workflow</span>
+      </div>
+      <div class="sample-body">
+        <h2>Parametric Revit Family Creation (.RFA)</h2>
+        <p class="sample-lead">Standardized, lightweight parametric families built to project shared parameters and manufacturer cut-sheets, tested across all type variants.</p>
+        <div class="sample-meta-list">
+          <div class="sample-meta-item"><strong>Classification</strong>Illustrative workflow (demonstration .RFA preview available on request)</div>
+          <div class="sample-meta-item"><strong>Inputs &amp; Software</strong>Cut-sheets, CAD blocks, shared parameters · Autodesk Revit</div>
+          <div class="sample-meta-item"><strong>Scope &amp; Variants</strong>Flexed dimensions, type catalogs, coarse/medium/fine 2D &amp; 3D representation</div>
+          <div class="sample-meta-item"><strong>QA &amp; Outputs</strong>Tested .RFA library, flexing checks, subcategory &amp; schedule verification</div>
         </div>
-        <div class="full-proj-body">
-          <h2 style="font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.3;">
-            Multi-Building Urban District
-          </h2>
-          <p style="font-size:.86rem;color:var(--text-secondary);line-height:1.55;">
-            Multi-model BIM coordination and pyRevit / Dynamo scripting to standardize sheet issuance, naming checks, and QA workflows across building blocks.
-          </p>
-
-          <div class="disclosure-box">
-            <div><strong>My Role &amp; Contribution:</strong> Contributed to coordination protocols, pyRevit/Python QA scripts for naming and parameter checks, and Dynamo helpers for repetitive tasks.</div>
-            <div><strong>Discipline:</strong> Multi-Discipline Coordination &amp; Scripting</div>
-            <div><strong>Scope of Work:</strong> Federated coordination support and Revit QA automation tooling.</div>
-          </div>
-
-          <div style="font-size:.82rem;font-weight:700;color:var(--text-primary);">Deliverables:</div>
-          <ul class="deliv-list">
-            <li>Multi-block federated Navisworks coordination files</li>
-            <li>pyRevit QA/QC checking scripts for team use</li>
-            <li>Dynamo graphs for repetitive layout and parameter tasks</li>
-            <li>Sheet setup and naming compliance checklists</li>
-          </ul>
-
-          <div class="proj-chips" style="margin-top:auto;padding-top:8px;">
-            <span class="proj-chip">Revit</span>
-            <span class="proj-chip">pyRevit</span>
-            <span class="proj-chip">Python</span>
-            <span class="proj-chip">Dynamo</span>
-            <span class="proj-chip">BIM 360</span>
-          </div>
-
-          <div class="nda-note">
-            <strong>Confidentiality Note:</strong> Representative BIM experience. Specific project names, floor areas, and internal time benchmarks are withheld under NDA.
-          </div>
-
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
-            <a href="../services/revit-automation/" style="font-size:.84rem;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:4px;">
-              Related Service: Revit Automation &rarr;
-            </a>
-          </div>
+        <div class="sample-foot">
+          <a href="../revit-bim-production/" class="prod-cta-link">View BIM Production Service &rarr;</a>
+          <a href="../#contact" class="prod-detail-link">Request sample extract</a>
         </div>
-      </article>
+      </div>
+    </article>
 
-      <!-- Project 5 -->
-      <article class="full-proj-card" data-category="mep coordination">
-        <div class="full-proj-img">
-          <img src="../assets/images/project_industrial.jpg" alt="Conceptual visual representing industrial MEP and plant room BIM coordination" width="1200" height="670" loading="lazy" decoding="async" />
-          <span class="proj-tag pt-mep">MEP · Coordination</span>
-          <span class="proj-visual-label">Representative Visual</span>
-        </div>
-        <div class="full-proj-body">
-          <h2 style="font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.3;">
-            Industrial Utility &amp; Plant Facility
-          </h2>
-          <p style="font-size:.86rem;color:var(--text-secondary);line-height:1.55;">
-            Dense MEP, piping, and equipment coordination in technical plant rooms with structured Navisworks clash grouping and ACC issue tracking.
-          </p>
+  </div>
 
-          <div class="disclosure-box">
-            <div><strong>My Role &amp; Contribution:</strong> Contributed within the MEP coordination team to Revit MEP modeling, equipment tagging schedules, clash grouping scripts, and ACC reviews.</div>
-            <div><strong>Discipline:</strong> MEP &amp; Utility Coordination</div>
-            <div><strong>Scope of Work:</strong> Plant room MEP modeling support, clash grouping, and coordination tracking.</div>
-          </div>
-
-          <div style="font-size:.82rem;font-weight:700;color:var(--text-primary);">Deliverables:</div>
-          <ul class="deliv-list">
-            <li>Detailed Revit MEP models for technical utility zones</li>
-            <li>Equipment tagging and schedule packages</li>
-            <li>Python-assisted clash grouping and priority lists</li>
-            <li>Navisworks federated review models (.NWD / .NWF)</li>
-          </ul>
-
-          <div class="proj-chips" style="margin-top:auto;padding-top:8px;">
-            <span class="proj-chip">Revit MEP</span>
-            <span class="proj-chip">Navisworks Manage</span>
-            <span class="proj-chip">Autodesk ACC</span>
-            <span class="proj-chip">Python</span>
-            <span class="proj-chip">AutoCAD</span>
-          </div>
-
-          <div class="nda-note">
-            <strong>Confidentiality Note:</strong> Representative BIM experience. Client name, facility location, and pipe/equipment counts are omitted for NDA compliance.
-          </div>
-
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
-            <a href="../services/mep-bim-coordination/" style="font-size:.84rem;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:4px;">
-              Related Service: MEP Coordination &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 6 -->
-      <article class="full-proj-card" data-category="architecture structure">
-        <div class="full-proj-img">
-          <img src="../assets/images/project_residential.jpg" alt="Conceptual visual representing a multi-tower residential BIM development" width="1200" height="670" loading="lazy" decoding="async" />
-          <span class="proj-tag pt-str">Architecture · Structure</span>
-          <span class="proj-visual-label">Representative Visual</span>
-        </div>
-        <div class="full-proj-body">
-          <h2 style="font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.3;">
-            Multi-Tower Residential Development
-          </h2>
-          <p style="font-size:.86rem;color:var(--text-secondary);line-height:1.55;">
-            Architectural and structural Revit modeling, standardized apartment unit libraries, construction documentation sheet sets, and quantity schedules.
-          </p>
-
-          <div class="disclosure-box">
-            <div><strong>My Role &amp; Contribution:</strong> Contributed within the project production team to architectural and structural Revit models, reusable unit families, sheet production, and QTO schedules.</div>
-            <div><strong>Discipline:</strong> Architecture &amp; Structure Production</div>
-            <div><strong>Scope of Work:</strong> Revit modeling, family standardization, documentation sheets, and schedules.</div>
-          </div>
-
-          <div style="font-size:.82rem;font-weight:700;color:var(--text-primary);">Deliverables:</div>
-          <ul class="deliv-list">
-            <li>Architectural and structural Revit (.RVT) models</li>
-            <li>Standardized residential unit and component families (.RFA)</li>
-            <li>Construction documentation sheet sets (PDF / DWG)</li>
-            <li>Model-based quantity take-off (QTO) schedules</li>
-          </ul>
-
-          <div class="proj-chips" style="margin-top:auto;padding-top:8px;">
-            <span class="proj-chip">Revit Architecture</span>
-            <span class="proj-chip">Revit Structure</span>
-            <span class="proj-chip">Families (.RFA)</span>
-            <span class="proj-chip">IFC</span>
-          </div>
-
-          <div class="nda-note">
-            <strong>Confidentiality Note:</strong> Representative BIM experience. Project details and sample deliverables are available on request, subject to confidentiality.
-          </div>
-
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
-            <a href="../services/cad-to-bim/" style="font-size:.84rem;font-weight:600;color:var(--blue);display:inline-flex;align-items:center;gap:4px;">
-              Related Service: CAD-to-BIM &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
+  <div class="lp-cta-banner">
+    <h2 style="font-size:clamp(1.6rem,3.2vw,2.2rem);">Want to Review an Anonymized Sample Relevant to Your Scope?</h2>
+    <p>Tell us what type of building or deliverable you need — Scan-to-BIM, AutoCAD 2D, Revit production, or families — and we can share a relevant demonstration extract or scope a small pilot.</p>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+      <a href="../#contact" class="btn btn-primary btn-lg">Request a Project Estimate</a>
+      <a href="mailto:bassem@digibuild-solutions.com?subject=Sample%20Deliverable%20Request" class="btn btn-secondary btn-lg" style="color:#FFFFFF;border-color:rgba(255,255,255,0.28);">Email: bassem@digibuild-solutions.com</a>
     </div>
+  </div>
+</main>
 
-    <!-- Related Services Navigation Bar -->
-    <section style="margin-top:72px;">
-      <h2 style="font-size:1.35rem;font-weight:700;margin-bottom:20px;color:var(--text-primary);">Explore DigiBuild BIM Services</h2>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
-        <a href="../services/freelance-bim-modeling/" style="display:block;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-lg);">
-          <div style="font-weight:700;font-size:.95rem;color:var(--text-primary);margin-bottom:4px;">Freelance BIM Modeling &rarr;</div>
-          <div style="font-size:.82rem;color:var(--text-secondary);">Focused Revit modeling, family creation, and documentation support.</div>
-        </a>
-        <a href="../services/cad-to-bim/" style="display:block;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-lg);">
-          <div style="font-weight:700;font-size:.95rem;color:var(--text-primary);margin-bottom:4px;">CAD to BIM &amp; Scan-to-BIM &rarr;</div>
-          <div style="font-size:.82rem;color:var(--text-secondary);">2D drafting cleanup, DWG/PDF conversion, and point-cloud-to-Revit modeling.</div>
-        </a>
-        <a href="../services/mep-bim-coordination/" style="display:block;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-lg);">
-          <div style="font-weight:700;font-size:.95rem;color:var(--text-primary);margin-bottom:4px;">MEP BIM Coordination &rarr;</div>
-          <div style="font-size:.82rem;color:var(--text-secondary);">Federated models, clash detection, and BCF issue tracking.</div>
-        </a>
-        <a href="../services/bim-management-iso-19650/" style="display:block;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-lg);">
-          <div style="font-weight:700;font-size:.95rem;color:var(--text-primary);margin-bottom:4px;">ISO 19650 Workflows &rarr;</div>
-          <div style="font-size:.82rem;color:var(--text-secondary);">BEP drafting support, CDE organization on ACC, and model QA checks.</div>
-        </a>
-        <a href="../services/revit-automation/" style="display:block;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-lg);">
-          <div style="font-weight:700;font-size:.95rem;color:var(--text-primary);margin-bottom:4px;">Revit &amp; pyRevit Automation &rarr;</div>
-          <div style="font-size:.82rem;color:var(--text-secondary);">Practical Python/pyRevit scripts for QA checks and batch sheet workflows.</div>
-        </a>
-      </div>
-    </section>
-
-    <!-- Consultation CTA -->
-    <div class="cta-card">
-      <h2 style="font-size:clamp(1.7rem,3.5vw,2.3rem);font-weight:800;margin-bottom:14px;">Need Reliable BIM Capacity for an Active Project?</h2>
-      <p style="font-size:1rem;color:#CBD5E1;max-width:620px;margin:0 auto 28px;line-height:1.6;">
-        Share your drawings, point cloud, or scope requirements for a focused review. Anonymized sample deliverables are available on request.
-      </p>
-      <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
-        <a href="../#contact" class="btn btn-primary btn-lg" style="background:#2563EB;">
-          <span>Discuss Your BIM Scope</span>
-        </a>
-        <a href="mailto:bassem@digibuild-solutions.com?subject=BIM%20Project%20Inquiry" class="btn btn-secondary btn-lg" style="color:#FFFFFF;border-color:rgba(255,255,255,0.28);">
-          <span>Email: bassem@digibuild-solutions.com</span>
-        </a>
-      </div>
+<footer style="background:var(--bg-surface);border-top:1px solid var(--border);padding:36px var(--container-pad);">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;">
+    <div style="font-size:.82rem;color:var(--text-muted);">© 2026 DigiBuild Solutions · Tunis, Tunisia · Remote International BIM &amp; CAD Support</div>
+    <div style="display:flex;gap:16px;font-size:.82rem;flex-wrap:wrap;">
+      <a href="../" style="color:var(--text-secondary);">Home</a>
+      <a href="../fr/" style="color:var(--blue);font-weight:600;" lang="fr">Version Française</a>
+      <a href="../scan-to-bim/" style="color:var(--text-secondary);">Scan-to-BIM</a>
+      <a href="../point-cloud-to-autocad/" style="color:var(--text-secondary);">AutoCAD 2D</a>
+      <a href="../revit-bim-production/" style="color:var(--text-secondary);">BIM Production</a>
     </div>
-
-  </main>
-
-  <!-- Footer -->
-  <footer style="background:var(--bg-surface);border-top:1px solid var(--border);padding:40px var(--container-pad);">
-    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
-      <div style="font-size:.82rem;color:var(--text-muted);">
-        © 2026 Mohamed Bassem Khemissi · <a href="../" style="color:var(--text-primary);font-weight:600;">DigiBuild Solutions</a>. All rights reserved.
-      </div>
-      <div style="display:flex;gap:18px;font-size:.82rem;flex-wrap:wrap;">
-        <a href="../" style="color:var(--text-secondary);">Home</a>
-        <a href="../#production-support" style="color:var(--text-secondary);">Services</a>
-        <a href="../#about" style="color:var(--text-secondary);">About</a>
-        <a href="./" style="color:var(--blue);font-weight:600;">Projects</a>
-        <a href="../#contact" style="color:var(--text-secondary);">Contact</a>
-        <a href="https://www.linkedin.com/in/mohamed-bassem-khemissi/" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:600;">LinkedIn</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Simple Client-side Filtering Script -->
-  <script>
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-pressed', 'false');
-        });
-        btn.classList.add('active');
-        btn.setAttribute('aria-pressed', 'true');
-
-        const filter = btn.dataset.filter;
-        document.querySelectorAll('#projectsContainer .full-proj-card').forEach(card => {
-          if (filter === 'all' || card.dataset.category.includes(filter)) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-  </script>
+  </div>
+</footer>
 
 </body>
 </html>
