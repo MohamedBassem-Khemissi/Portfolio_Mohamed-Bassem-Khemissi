@@ -1,0 +1,27 @@
+name: Site Integrity Checks
+
+on:
+  push:
+    branches:
+      - '**'
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  verify-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check main.js syntax
+        run: node -c main.js
+
+      - name: Run sitemap, link, schema, GSC tag, and claims checks
+        run: node .github/scripts/check-site.mjs
