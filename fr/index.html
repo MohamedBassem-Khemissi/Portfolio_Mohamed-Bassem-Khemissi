@@ -48,7 +48,7 @@
         "@id": "https://digibuild-solutions.com/#website",
         "url": "https://digibuild-solutions.com/",
         "name": "DigiBuild Solutions",
-        "publisher": { "@id": "https://digibuild-solutions.com/#organization" },
+        "publisher": { "@id": "https://digibuild-solutions.com/#founder" },
         "inLanguage": ["fr", "en"]
       },
       {
@@ -56,18 +56,75 @@
         "@id": "https://digibuild-solutions.com/#organization",
         "name": "DigiBuild Solutions",
         "url": "https://digibuild-solutions.com/fr/",
-        "email": "info@digibuild-solutions.com",
-        "description": "Prestataire de sous-traitance BIM et CAO à distance basé en Tunisie, accompagnant les géomètres, bureaux d'études, architectes et entreprises AEC à l'international.",
+        "email": "bassem@digibuild-solutions.com",
+        "description": "Activité indépendante de production BIM et CAO à distance de Mohamed Bassem Khemissi, basée à Tunis, Tunisie (CET / UTC+1), accompagnant les géomètres, bureaux d'études, architectes et entreprises AEC à l'international.",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Tunis",
           "addressCountry": "TN"
         },
         "areaServed": ["Europe", "North America", "Gulf"],
+        "availableLanguage": ["French", "English"],
+        "sameAs": [
+          "https://www.linkedin.com/company/digibuild-solutions/"
+        ],
         "founder": {
           "@type": "Person",
-          "name": "Mohamed Bassem Khemissi"
+          "@id": "https://digibuild-solutions.com/#founder",
+          "name": "Mohamed Bassem Khemissi",
+          "email": "bassem@digibuild-solutions.com",
+          "sameAs": [
+            "https://www.linkedin.com/in/mohamed-bassem-khemissi/",
+            "https://www.linkedin.com/company/digibuild-solutions/",
+            "https://github.com/MohamedBassem-Khemissi"
+          ]
         }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://digibuild-solutions.com/fr/#faqpage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelles informations fournir pour obtenir une estimation ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pour préparer un devis précis, transmettez un court descriptif du projet, les livrables attendus (maquette Revit, plans/coupes/façades DWG ou familles), une idée de la surface ou du nombre de plans, la version logicielle souhaitée et un lien sécurisé vers un extrait des fichiers sources."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment transférer des nuages de points volumineux ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Merci d'indiquer dans le formulaire un lien de partage sécurisé (Google Drive, OneDrive, SharePoint, WeTransfer, Smash ou votre plateforme CDE) plutôt que de tenter d'envoyer des fichiers lourds directement via le site web."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Pouvez-vous travailler avec notre gabarit Revit ou notre charte AutoCAD ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Les workflows de production s'alignent sur vos gabarits Revit (.RTE), chartes de calques AutoCAD, cartouches et conventions de nommage. Le partage de ces éléments en amont garantit des fichiers directement exploitables par votre équipe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où est situé DigiBuild et avec quels pays travaillez-vous ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DigiBuild Solutions est l'activité indépendante de production BIM et CAO à distance de Mohamed Bassem Khemissi, basée à Tunis, Tunisie (CET / UTC+1), travaillant en français et en anglais pour des clients B2B en Europe (France, Belgique, Pays-Bas, Allemagne, Royaume-Uni), en Amérique du Nord (Canada, États-Unis) et dans le Golfe (Émirats, Qatar, Arabie Saoudite)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment sont gérées la confidentialité, les NDA et les révisions ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tous vos fichiers sont strictement réservés à l'exécution de votre mission et ne sont jamais diffusés sans accord écrit. Un accord de confidentialité (NDA) est disponible avant tout partage de fichiers, et les cycles de revue sont précisés dans la proposition initiale avant démarrage."
+            }
+          }
+        ]
       }
     ]
   }
@@ -94,7 +151,7 @@
         <li><a href="#samples"    class="nav-link">Exemples</a></li>
         <li><a href="#about"      class="nav-link">À propos</a></li>
         <li><a href="#faq"        class="nav-link">FAQ</a></li>
-        <li><a href="#contact"    class="nav-link">Contact</a></li>
+        <li><a href="contact/"    class="nav-link">Contact</a></li>
         <li class="mobile-nav-cta"><a href="#contact" class="btn btn-primary">Demander une estimation</a></li>
       </ul>
 
@@ -127,7 +184,7 @@
   <div class="hero-left">
     <div class="hero-eyebrow" aria-label="Modèle de collaboration à distance">
       <span class="hero-eyebrow-badge">Production B2B</span>
-      <span class="hero-eyebrow-text">Basé en Tunisie · Europe, Amérique du Nord &amp; Golfe</span>
+      <span class="hero-eyebrow-text">Tunis, Tunisie (CET / UTC+1) · Français &amp; Anglais</span>
     </div>
 
     <h1>
@@ -147,7 +204,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
         <a href="#samples" class="btn btn-secondary btn-lg">
-          <span>Voir nos exemples de travail</span>
+          <span>Voir les exemples de travail</span>
         </a>
         <button type="button" id="watchIntroBtn" class="btn btn-secondary btn-lg" aria-label="Regarder la vidéo de présentation">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
@@ -371,7 +428,7 @@
 <section id="industries" aria-labelledby="industries-h" style="padding:clamp(68px,9vw,112px) var(--container-pad);">
   <div class="production-wrap">
     <div class="section-header" style="margin-bottom:48px;max-width:740px;">
-      <div class="section-tag reveal" style="display:inline-flex;"><span class="dot"></span><span>Qui Nous Accompagnons</span></div>
+      <div class="section-tag reveal" style="display:inline-flex;"><span class="dot"></span><span>Clients Accompagnés</span></div>
       <h2 id="industries-h" class="reveal d1">Un Appui Discret pour Vos <span class="gradient-text">Pics de Production</span></h2>
       <p class="section-sub reveal d2">DigiBuild intervient en sous-traitance B2B à distance pour les équipes techniques qui souhaitent livrer plus vite sans alourdir leur structure fixe.</p>
     </div>
@@ -422,7 +479,7 @@
 <section id="process" class="process-section" aria-labelledby="process-h">
   <div class="production-wrap">
     <div class="section-header" style="margin-bottom:48px;max-width:740px;">
-      <div class="section-tag reveal" style="display:inline-flex;"><span class="dot"></span><span>Notre Méthode</span></div>
+      <div class="section-tag reveal" style="display:inline-flex;"><span class="dot"></span><span>Méthode</span></div>
       <h2 id="process-h" class="reveal d1">Un Processus Simple en <span class="gradient-text">5 Étapes Cadrées</span></h2>
       <p class="section-sub reveal d2">Périmètre, données d'entrée, standards et révisions sont validés par écrit avant le lancement de la production.</p>
     </div>
@@ -436,7 +493,7 @@
       <div class="process-step reveal d2">
         <div class="process-num">02</div>
         <h3>Revue des exigences</h3>
-        <p>Nous vérifions la qualité des données, les unités, les éléments attendus, les exclusions et vos chartes.</p>
+        <p>Mohamed Bassem Khemissi vérifie la qualité des données, les unités, les éléments attendus, les exclusions et vos chartes.</p>
       </div>
       <div class="process-step reveal d3">
         <div class="process-num">03</div>
@@ -615,7 +672,7 @@
           </div>
           <div class="sample-disclaimer">Mention : Workflow illustratif — non présenté comme une mission commandée par un client.</div>
           <div class="sample-foot">
-            <a href="production-bim-revit/" class="prod-cta-link">Voir la page Familles Revit &rarr;</a>
+            <a href="familles-revit/" class="prod-cta-link">Voir la page Familles Revit &rarr;</a>
             <a href="#contact" class="prod-detail-link" data-prefill-service="Création de Familles Revit">Demander un extrait / devis</a>
           </div>
         </div>
@@ -704,10 +761,10 @@
         </h2>
 
         <p class="reveal d2" style="font-size:.98rem;color:var(--text-secondary);line-height:1.8;margin-bottom:16px;">
-          <strong>DigiBuild Solutions</strong> est un prestataire indépendant de production BIM et CAO à distance basé à <strong>Tunis, Tunisie</strong>, fondé par <strong>Mohamed Bassem Khemissi</strong>. Nous collaborons en B2B avec des cabinets de géomètres, agences d'architecture, bureaux d'études et entreprises de construction à l'international.
+          <strong>DigiBuild Solutions</strong> est l'activité indépendante de production BIM et CAO à distance de <strong>Mohamed Bassem Khemissi</strong>, basée à <strong>Tunis, Tunisie (CET / UTC+1)</strong>. Les échanges et la production sont assurés directement par le fondateur en <strong>français et en anglais</strong> pour des cabinets de géomètres, agences d'architecture, bureaux d'études et entreprises de construction à l'international.
         </p>
         <p class="reveal d2" style="font-size:.98rem;color:var(--text-secondary);line-height:1.8;margin-bottom:10px;">
-          L'ensemble de la production est réalisé à distance depuis la Tunisie — nous ne revendiquons ni bureau local ni filiale dans d'autres pays. Notre fuseau horaire (CET / CEST) facilite des échanges fluides avec la France, la Belgique, la Suisse et l'ensemble de l'Europe, tout en restant flexible pour le Canada, les États-Unis et le Golfe.
+          L'ensemble de la production est réalisé à distance depuis la Tunisie — DigiBuild Solutions ne dispose d'aucun bureau local ni filiale dans d'autres pays. Le fuseau horaire de Tunis (CET / UTC+1) facilite des échanges directs avec la France, la Belgique, la Suisse et l'Europe, tout en restant flexible pour le Canada, les États-Unis et le Golfe.
         </p>
 
         <div class="markets-grid reveal d3" aria-label="Marchés accompagnés à distance">
@@ -726,7 +783,7 @@
         </div>
 
         <div class="reveal d4" style="padding:18px 20px;border-radius:var(--r-lg);background:var(--bg-surface);border:1px solid var(--border);font-size:.86rem;color:var(--text-secondary);line-height:1.65;">
-          <strong style="color:var(--text-primary);">Engagement de confidentialité :</strong> Vos nuages de points, plans DWG et maquettes Revit restent strictement confidentiels. DigiBuild ne publie jamais de fichiers, noms de clients ou captures sans autorisation écrite explicite.
+          <strong style="color:var(--text-primary);">Disponibilité &amp; Confidentialité :</strong> Missions à distance acceptées sur périmètre défini — disponibilité confirmée selon la demande. NDA disponible · Extrait de livrable anonymisé sur demande. Aucun fichier client n'est jamais publié sans autorisation écrite explicite.
         </div>
       </div>
     </div>
@@ -780,7 +837,7 @@
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
         <div class="faq-a" aria-hidden="true">
-          <div class="faq-a-inner">Oui. Nos workflows peuvent s'aligner sur vos gabarits Revit (.RTE), chartes de calques AutoCAD, cartouches et conventions de nommage. Le partage de ces éléments en amont garantit des fichiers directement exploitables par votre équipe.</div>
+          <div class="faq-a-inner">Oui. Les workflows de production s'alignent sur vos gabarits Revit (.RTE), chartes de calques AutoCAD, cartouches et conventions de nommage. Le partage de ces éléments en amont garantit des fichiers directement exploitables par votre équipe.</div>
         </div>
       </div>
 
@@ -790,17 +847,17 @@
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
         <div class="faq-a" aria-hidden="true">
-          <div class="faq-a-inner">DigiBuild Solutions est basé à Tunis, Tunisie, et intervient exclusivement à distance pour des clients B2B en Europe (France, Belgique, Pays-Bas, Allemagne, Royaume-Uni), en Amérique du Nord (Canada, États-Unis) et dans le Golfe (Émirats, Qatar, Arabie Saoudite).</div>
+          <div class="faq-a-inner">DigiBuild Solutions est l'activité indépendante de production BIM et CAO à distance de Mohamed Bassem Khemissi, basée à Tunis, Tunisie (CET / UTC+1), travaillant en français et en anglais pour des clients B2B en Europe (France, Belgique, Pays-Bas, Allemagne, Royaume-Uni), en Amérique du Nord (Canada, États-Unis) et dans le Golfe (Émirats, Qatar, Arabie Saoudite).</div>
         </div>
       </div>
 
       <div class="faq-item" role="listitem">
         <button type="button" class="faq-q" aria-expanded="false">
-          <span>Comment sont gérées la confidentialité et les révisions ?</span>
+          <span>Comment sont gérées la confidentialité, les NDA et les révisions ?</span>
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
         <div class="faq-a" aria-hidden="true">
-          <div class="faq-a-inner">Tous vos fichiers sont strictement réservés à l'exécution de votre mission et ne sont jamais diffusés sans accord écrit. Les cycles de revue et d'ajustements sont précisés dans la proposition initiale avant démarrage.</div>
+          <div class="faq-a-inner">Tous vos fichiers sont strictement réservés à l'exécution de votre mission et ne sont jamais diffusés sans accord écrit. Un accord de confidentialité (NDA) est disponible avant tout partage de fichiers, et les cycles de revue sont précisés dans la proposition initiale avant démarrage.</div>
         </div>
       </div>
     </div>
@@ -818,7 +875,7 @@
         <div class="section-tag reveal"><span class="dot"></span><span>Demande de Devis</span></div>
         <h2 id="contact-h" class="reveal d1">Demander une <span class="gradient-text">Estimation Projet</span></h2>
         <p class="reveal d2" style="margin-top:14px;color:var(--text-secondary);line-height:1.75;">
-          Décrivez votre besoin, vos livrables attendus et joignez si besoin un lien sécurisé vers un extrait de fichiers. Nous examinerons votre périmètre et reviendrons vers vous par email.
+          Missions à distance acceptées sur périmètre défini — disponibilité confirmée selon la demande. Décrivez votre besoin, vos livrables attendus et joignez si besoin un lien sécurisé vers un extrait de fichiers pour une revue directe par Mohamed Bassem Khemissi. NDA disponible · Extrait de livrable anonymisé sur demande.
         </p>
 
         <div class="contact-items reveal d3" style="margin-top:24px;">
@@ -826,17 +883,17 @@
             <div class="contact-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
             <div><div class="contact-item-label">Devis &amp; Contact Direct</div><div class="contact-item-value">bassem@digibuild-solutions.com</div></div>
           </a>
-          <a href="mailto:info@digibuild-solutions.com" class="contact-item" aria-label="Contact général">
-            <div class="contact-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-            <div><div class="contact-item-label">Informations Générales</div><div class="contact-item-value">info@digibuild-solutions.com</div></div>
-          </a>
-          <a href="https://www.linkedin.com/in/mohamed-bassem-khemissi/" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+          <a href="https://www.linkedin.com/company/digibuild-solutions/" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Page LinkedIn DigiBuild Solutions">
             <div class="contact-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></div>
-            <div><div class="contact-item-label">LinkedIn</div><div class="contact-item-value">linkedin.com/in/mohamed-bassem-khemissi</div></div>
+            <div><div class="contact-item-label">Page LinkedIn DigiBuild</div><div class="contact-item-value">linkedin.com/company/digibuild-solutions</div></div>
+          </a>
+          <a href="https://www.linkedin.com/in/mohamed-bassem-khemissi/" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn Fondateur">
+            <div class="contact-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></div>
+            <div><div class="contact-item-label">LinkedIn Fondateur</div><div class="contact-item-value">linkedin.com/in/mohamed-bassem-khemissi</div></div>
           </a>
           <div class="contact-item">
             <div class="contact-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-            <div><div class="contact-item-label">Base &amp; Mode d'intervention</div><div class="contact-item-value">Tunis, Tunisie · Sous-traitance B2B à distance</div></div>
+            <div><div class="contact-item-label">Base, Fuseau &amp; Langues</div><div class="contact-item-value">Tunis, Tunisie (CET / UTC+1) · Français &amp; Anglais</div></div>
           </div>
         </div>
       </div>
@@ -923,13 +980,13 @@
             <span id="fBtnText">Demander une estimation</span>
           </button>
 
-          <p class="form-privacy">Vos informations seront utilisées uniquement pour examiner votre demande et répondre à votre projet.</p>
+          <p class="form-privacy">Vos données sont transmises via FormSubmit uniquement pour examiner votre demande et y répondre. <a href="confidentialite/" style="color:var(--blue);text-decoration:underline;">Politique de Confidentialité &amp; Mentions Légales</a>.</p>
         </form>
 
         <div id="fSuccess" style="display:none;text-align:center;padding:40px 20px;" role="status" aria-live="polite">
           <div style="font-size:2.4rem;margin-bottom:12px;color:var(--emerald);" aria-hidden="true">✓</div>
           <div style="font-family:var(--font-display);font-weight:700;font-size:1.12rem;color:var(--text-primary);margin-bottom:8px;">Demande bien reçue</div>
-          <p style="font-size:.9rem;color:var(--text-secondary);max-width:440px;margin:0 auto;line-height:1.6;">Merci pour votre message. Nous examinerons votre périmètre et reviendrons vers vous par email.</p>
+          <p style="font-size:.9rem;color:var(--text-secondary);max-width:440px;margin:0 auto;line-height:1.6;">Merci pour votre message. Mohamed Bassem Khemissi examinera votre périmètre et vous répondra directement par email.</p>
           <button type="button" id="fResetBtn" class="btn btn-secondary" style="margin-top:20px;padding:9px 22px;font-size:.84rem;">Envoyer une autre demande</button>
         </div>
       </div>
@@ -949,12 +1006,15 @@
         <a href="./" style="display:inline-block;margin-bottom:14px;" aria-label="DigiBuild Solutions">
           <img src="../assets/images/digibuild_logo.png" alt="DigiBuild Solutions" width="165" height="36" style="height:36px;width:auto;display:block;" />
         </a>
-        <p style="font-size:.84rem;color:var(--text-secondary);line-height:1.75;max-width:310px;">
-          Sous-traitance BIM et CAO à distance basée à Tunis, Tunisie — accompagnant les géomètres, bureaux d'études, architectes et entreprises AEC en Europe, Amérique du Nord et dans le Golfe.
+        <p style="font-size:.84rem;color:var(--text-secondary);line-height:1.75;max-width:320px;">
+          Activité indépendante de production BIM et CAO à distance de Mohamed Bassem Khemissi, basée à Tunis, Tunisie (CET / UTC+1) — Français &amp; Anglais.
         </p>
         <div style="display:flex;gap:10px;margin-top:18px;">
-          <a href="https://www.linkedin.com/in/mohamed-bassem-khemissi/" target="_blank" rel="noopener noreferrer" class="footer-soc" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/company/digibuild-solutions/" target="_blank" rel="noopener noreferrer" class="footer-soc" aria-label="Page LinkedIn DigiBuild Solutions">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/mohamed-bassem-khemissi/" target="_blank" rel="noopener noreferrer" class="footer-soc" aria-label="LinkedIn Mohamed Bassem Khemissi">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           </a>
           <a href="https://github.com/MohamedBassem-Khemissi" target="_blank" rel="noopener noreferrer" class="footer-soc" aria-label="GitHub">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
@@ -967,7 +1027,8 @@
         <ul style="display:flex;flex-direction:column;gap:9px;">
           <li><a href="scan-to-bim/"                   style="font-size:.84rem;color:var(--text-secondary);">Scan-to-BIM (Nuage vers Revit)</a></li>
           <li><a href="nuage-de-points-vers-autocad/"  style="font-size:.84rem;color:var(--text-secondary);">Nuage / PDF vers AutoCAD 2D</a></li>
-          <li><a href="production-bim-revit/"          style="font-size:.84rem;color:var(--text-secondary);">Production BIM &amp; Familles Revit</a></li>
+          <li><a href="familles-revit/"                style="font-size:.84rem;color:var(--text-secondary);">Création de Familles Revit (.RFA)</a></li>
+          <li><a href="production-bim-revit/"          style="font-size:.84rem;color:var(--text-secondary);">Production BIM &amp; Revit</a></li>
           <li><a href="../projects/"                   style="font-size:.84rem;color:var(--text-secondary);">Exemples &amp; Mentions</a></li>
         </ul>
       </div>
@@ -979,23 +1040,24 @@
           <li><a href="#industries" style="font-size:.84rem;color:var(--text-secondary);">Clients accompagnés</a></li>
           <li><a href="#process"    style="font-size:.84rem;color:var(--text-secondary);">Méthode de travail</a></li>
           <li><a href="#about"      style="font-size:.84rem;color:var(--text-secondary);">À propos</a></li>
-          <li><a href="#contact"    style="font-size:.84rem;color:var(--text-secondary);">Demander un devis</a></li>
+          <li><a href="contact/"    style="font-size:.84rem;color:var(--text-secondary);">Contact &amp; Devis</a></li>
         </ul>
       </div>
 
       <div>
-        <div style="font-family:var(--font-display);font-weight:700;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;color:var(--text-primary);margin-bottom:14px;">Langues &amp; Contact</div>
+        <div style="font-family:var(--font-display);font-weight:700;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;color:var(--text-primary);margin-bottom:14px;">Langues &amp; Légal</div>
         <ul style="display:flex;flex-direction:column;gap:9px;">
           <li><a href="../" style="font-size:.84rem;color:var(--blue);font-weight:600;" lang="en">English Version (EN)</a></li>
+          <li><a href="contact/" style="font-size:.84rem;color:var(--text-secondary);">Page Contact</a></li>
+          <li><a href="confidentialite/" style="font-size:.84rem;color:var(--text-secondary);">Confidentialité &amp; Mentions Légales</a></li>
           <li><a href="mailto:bassem@digibuild-solutions.com" style="font-size:.84rem;color:var(--text-secondary);">bassem@digibuild-solutions.com</a></li>
-          <li><a href="mailto:info@digibuild-solutions.com"   style="font-size:.84rem;color:var(--text-secondary);">info@digibuild-solutions.com</a></li>
         </ul>
       </div>
     </div>
 
     <div style="border-top:1px solid var(--border);padding-top:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <p style="font-size:.78rem;color:var(--text-muted);">© 2026 DigiBuild Solutions · Mohamed Bassem Khemissi. Tous droits réservés.</p>
-      <p style="font-size:.74rem;color:var(--text-muted);font-family:var(--font-mono);">Tunis, Tunisie · Production BIM &amp; CAO à distance</p>
+      <p style="font-size:.78rem;color:var(--text-muted);">© 2026 DigiBuild Solutions — Activité indépendante de production BIM et CAO à distance de Mohamed Bassem Khemissi, basée à Tunis, Tunisie.</p>
+      <p style="font-size:.74rem;color:var(--text-muted);font-family:var(--font-mono);">CET / UTC+1 · Français &amp; Anglais · NDA disponible</p>
     </div>
   </div>
 </footer>

@@ -21,7 +21,7 @@
       errCompany: 'Please enter your company or organization name.',
       errDesc:    'Please briefly describe your project scope.',
       errUrl:     'Please enter a valid URL starting with https:// or http:// (or leave blank).',
-      errSend:    'We could not submit the form directly right now. Use the button below to email your inquiry to bassem@digibuild-solutions.com.',
+      errSend:    'Direct form submission failed right now. Use the button below to email your inquiry to bassem@digibuild-solutions.com.',
       errMailto:  'Open Pre-filled Email'
     },
     fr: {
