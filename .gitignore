@@ -1,0 +1,27 @@
+# OS metadata files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local agent / tool scratch & logs
+scratch/
+.qodo/
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+
+# Dependencies & environment secrets
+node_modules/
+.env
+.env.*
